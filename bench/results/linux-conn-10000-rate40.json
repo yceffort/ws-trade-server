@@ -1,0 +1,70 @@
+{
+  "clients": {
+    "normal": 9950,
+    "probes": 50,
+    "stalled": 0
+  },
+  "config": {
+    "connections": 10000,
+    "probes": 50,
+    "rate": 40,
+    "ring": "/tmp/tmp.8peUsmlhzU/ring",
+    "seconds": 20,
+    "stalled": 0,
+    "symbols": [
+      "/topic/v1/kr/stock/trade/A005930",
+      "/topic/v1/kr/stock/trade/A000660",
+      "/topic/v1/us/stock/trade/US19990122001"
+    ],
+    "url": "ws://127.0.0.1:34041/ws",
+    "warmup": 3
+  },
+  "connect": {
+    "failed": 0,
+    "millis": 3435,
+    "ready": 10000
+  },
+  "latency_us": {
+    "max": 90691,
+    "outside_window": 344,
+    "p50": 27140,
+    "p90": 48598,
+    "p99": 69250,
+    "samples": 121650,
+    "unmatched": 0,
+    "unparsed": 0
+  },
+  "messages": {
+    "expected": 24330000,
+    "measured": 24347489,
+    "per_sec": 1217374.45,
+    "ratio": 1.0028175914508837,
+    "total": 27900000
+  },
+  "seq_gap_clients": 0,
+  "stalled_kicked": 0,
+  "unexpected_disconnects": 0,
+  "written": {
+    "measured": 2433,
+    "per_sec": 121.65,
+    "total": 2790
+  },
+  "gateway": {
+    "poll_us": 200,
+    "rss_kb_idle": 2672,
+    "rss_kb_max": 117372,
+    "cpu_pct_mean": 278.2,
+    "cpu_pct_max": 316,
+    "cpu_pct_from_time": 363.5,
+    "samples": 20
+  },
+  "environment": {
+    "os": "Linux 7.0.14-orbstack-00380-ga7e0a2dc9535 aarch64",
+    "cpu_model": null,
+    "cores": 10,
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "commit": "41fbe534f6e66af4355caf6f2b7ad540513e58aa",
+    "gateway_cpus": "0-3",
+    "loadgen_cpus": "4-9"
+  }
+}

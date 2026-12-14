@@ -1,0 +1,75 @@
+{
+  "clients": {
+    "normal": 40,
+    "probes": 50,
+    "stalled": 10
+  },
+  "config": {
+    "connections": 100,
+    "probes": 50,
+    "rate": 300.0,
+    "ring": "/var/folders/v5/gcj4wdxs0xs4m813pdmdcwqc0000gn/T/tmp.9fFcSYKDEz/ring",
+    "seconds": 20,
+    "stalled": 10,
+    "symbols": [
+      "/topic/v1/kr/stock/trade/A005930",
+      "/topic/v1/kr/stock/trade/A000660",
+      "/topic/v1/us/stock/trade/US19990122001"
+    ],
+    "url": "ws://127.0.0.1:49738/ws",
+    "warmup": 1
+  },
+  "connect": {
+    "failed": 0,
+    "millis": 14,
+    "ready": 100
+  },
+  "delivery": {
+    "delivered": 906700,
+    "expected": 906700,
+    "ratio": 1.0
+  },
+  "latency_us": {
+    "max": 4898,
+    "outside_window": 50,
+    "p50": 775,
+    "p90": 1467,
+    "p99": 2447,
+    "samples": 906700,
+    "unmatched": 0,
+    "unparsed": 0
+  },
+  "messages": {
+    "measured": 1632150,
+    "per_sec": 81607.5,
+    "total": 1683540
+  },
+  "seq_gap_clients": 0,
+  "stalled_kicked": 10,
+  "unexpected_disconnects": 0,
+  "written": {
+    "measured": 18134,
+    "per_sec": 906.7,
+    "total": 19062
+  },
+  "gateway": null,
+  "stalled_kicked_at_s": [
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20,
+    3.20
+  ],
+  "environment": {
+    "os": "Darwin 27.2.0 arm64",
+    "cpu_model": "Apple M5",
+    "cores": 10,
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "commit": "47563840775daf4ac94ab106452730e7beac9a28"
+  }
+}
