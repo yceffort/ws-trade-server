@@ -1,0 +1,77 @@
+{
+  "clients": {
+    "normal": 40,
+    "probes": 50,
+    "stalled": 10
+  },
+  "config": {
+    "connections": 100,
+    "probes": 50,
+    "rate": 300.0,
+    "ring": "/tmp/tmp.yRauMzd8rp/ring",
+    "seconds": 20,
+    "stalled": 10,
+    "symbols": [
+      "/topic/v1/kr/stock/trade/A005930",
+      "/topic/v1/kr/stock/trade/A000660",
+      "/topic/v1/us/stock/trade/US19990122001"
+    ],
+    "url": "ws://127.0.0.1:37171/ws",
+    "warmup": 1
+  },
+  "connect": {
+    "failed": 0,
+    "millis": 5,
+    "ready": 100
+  },
+  "delivery": {
+    "delivered": 898450,
+    "expected": 898450,
+    "ratio": 1.0
+  },
+  "latency_us": {
+    "max": 8528,
+    "outside_window": 120,
+    "p50": 1860,
+    "p90": 3754,
+    "p99": 5375,
+    "samples": 898450,
+    "unmatched": 0,
+    "unparsed": 0
+  },
+  "messages": {
+    "measured": 1617336,
+    "per_sec": 80866.8,
+    "total": 1670310
+  },
+  "seq_gap_clients": 0,
+  "stalled_kicked": 10,
+  "unexpected_disconnects": 0,
+  "written": {
+    "measured": 17969,
+    "per_sec": 898.45,
+    "total": 18882
+  },
+  "gateway": null,
+  "stalled_kicked_at_s": [
+    8.99,
+    8.99,
+    9.02,
+    9.04,
+    9.04,
+    9.04,
+    9.04,
+    9.04,
+    9.05,
+    9.06
+  ],
+  "environment": {
+    "os": "Linux 7.0.14-orbstack-00380-ga7e0a2dc9535 aarch64",
+    "cpu_model": "",
+    "cores": 10,
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "commit": "47563840775daf4ac94ab106452730e7beac9a28",
+    "gateway_cpus": "0-3",
+    "loadgen_cpus": "4-9"
+  }
+}
